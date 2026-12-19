@@ -1,22 +1,33 @@
-# Hey there 👋
+# Hi, I'm Sagar
 
-I'm Sagar, a BCA student and aspiring software developer from India.
+**BCA Student · Web Application Development · AI-assisted Prototyping**
 
-I’m currently learning programming, problem solving, and modern development tools while building projects and improving my skills every day.
+I build web applications, interactive prototypes and business website concepts while strengthening my software engineering fundamentals. Open to development internships, freelance projects and hackathon collaborations.
 
-This profile is where I’ll be sharing my projects, experiments, and everything I learn throughout my development journey.
+## Featured projects
 
-## Tools & Tech
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **AeroPath** | Emergency-response prototype with ambulance tracking, hospital matching and dispatch workflows. | [Live demo](https://aeropathpro.netlify.app/) · [Source](https://github.com/sagarmeenacs/aeropathh) |
+| **FORMA** | Architecture studio portfolio and enquiry-management website concept. | [Live demo](https://forma-portfolio-sagarmeenacs.netlify.app/) |
+| **MONO** | Event landing page concept with event details, schedules and registration. | [Live demo](https://monolanding.netlify.app/) |
+| **Creative's Cafe** | Full-stack café website with a database-backed administration workspace. | [Source](https://github.com/sagarmeenacs/creatives-cafe) |
+| **SmileCare** | Responsive dental clinic website concept. | [Source](https://github.com/sagarmeenacs/smilecare-dentalcare-clinic) |
+| **Jaipur Career Academy** | Education website and enquiry experience. | [Live demo](https://acaddemobysagar.netlify.app/) |
 
-- Python
-- C Programming
-- HTML, CSS
-- Git & GitHub
-- Blender
+AeroPath is a hackathon demonstration, not a validated medical or emergency dispatch system. Business website concepts are portfolio projects.
 
-## A Bit About Me
+## Technical toolkit
 
-- 👀 I love maths and physics
-- 📚 Curious to learn new things daily
-- 🌸 Into anime and manga/manhwa
-- 🕶️ Late night coding sessions enjoyer
+| Area | Technologies |
+| :--- | :--- |
+| Programming fundamentals | C, Python, HTML, CSS, JavaScript |
+| Web applications | React, TypeScript, Vite, Node.js, Express |
+| Data and integrations | Supabase, SQLite, Leaflet, OpenStreetMap |
+| Development workflow | Git, GitHub, VS Code, Netlify, prompt engineering, AI-assisted development |
+
+I'm developing hands-on experience through personal projects and strengthening independent coding, debugging and application design skills.
+
+## Explore more
+
+[Browse my repositories](https://github.com/sagarmeenacs?tab=repositories)
