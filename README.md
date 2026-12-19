@@ -31,3 +31,16 @@ I'm developing hands-on experience through personal projects and strengthening i
 ## Explore more
 
 [Browse my repositories](https://github.com/sagarmeenacs?tab=repositories)
+
+## Honors & Awards
+
+- **2nd Place — NINAAD 2026:** Inter-College Hackathon, Parishkar College of Global Excellence.
+- **2nd Prize — Eureka! Road to Enterprise 2026:** Entrepreneurship pitching competition organized by INCEPT E-Cell in association with E-Cell IIT Bombay.
+
+## Education
+
+**Bachelor of Computer Applications (BCA)**
+
+S.S. Jain Subodh College of Global Excellence
+
+June 2026 – June 2029 (Expected)
